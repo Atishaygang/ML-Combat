@@ -1,0 +1,121 @@
+date,day_of_week,time_slot,time_slot_encoded,item_name,item_category,predicted_demand,confidence_score
+2024-03-06,Wednesday,breakfast,1,Paneer Tikka,main,65,0.85
+2024-03-06,Wednesday,breakfast,1,Butter Chicken,main,60,0.85
+2024-03-06,Wednesday,breakfast,1,Milkshake,drinks,54,0.85
+2024-03-06,Wednesday,breakfast,1,Dal Makhani,main,53,0.85
+2024-03-06,Wednesday,breakfast,1,Chole Bhature,main,50,0.85
+2024-03-06,Wednesday,breakfast,1,Raita,sides,49,0.85
+2024-03-06,Wednesday,breakfast,1,Chicken Curry,main,47,0.85
+2024-03-06,Wednesday,breakfast,1,Veg Thali,main,46,0.85
+2024-03-06,Wednesday,breakfast,1,Coffee,drinks,42,0.85
+2024-03-06,Wednesday,breakfast,1,Mineral Water,drinks,42,0.85
+2024-03-06,Wednesday,breakfast,1,Fruit Juice,drinks,41,0.85
+2024-03-06,Wednesday,breakfast,1,Cold Coffee,drinks,41,0.85
+2024-03-06,Wednesday,breakfast,1,Roti,sides,40,0.85
+2024-03-06,Wednesday,breakfast,1,Garlic Naan,sides,40,0.85
+2024-03-06,Wednesday,breakfast,1,Plain Rice,sides,39,0.85
+2024-03-06,Wednesday,breakfast,1,Egg Curry,main,38,0.85
+2024-03-06,Wednesday,breakfast,1,Bread Rolls,sides,38,0.85
+2024-03-06,Wednesday,breakfast,1,Soup,sides,38,0.85
+2024-03-06,Wednesday,breakfast,1,Papad,sides,38,0.85
+2024-03-06,Wednesday,breakfast,1,Soft Drink,drinks,37,0.85
+2024-03-06,Wednesday,breakfast,1,Jeera Rice,sides,37,0.85
+2024-03-06,Wednesday,breakfast,1,Fresh Lime,drinks,36,0.85
+2024-03-06,Wednesday,breakfast,1,Pizza,main,36,0.85
+2024-03-06,Wednesday,breakfast,1,Masala Chai,drinks,35,0.85
+2024-03-06,Wednesday,breakfast,1,Buttermilk,drinks,35,0.85
+2024-03-06,Wednesday,breakfast,1,Lassi,drinks,35,0.85
+2024-03-06,Wednesday,breakfast,1,Biryani,main,33,0.85
+2024-03-06,Wednesday,breakfast,1,French Fries,sides,33,0.85
+2024-03-06,Wednesday,breakfast,1,Fish Fry,main,28,0.85
+2024-03-06,Wednesday,breakfast,1,Salad,sides,27,0.85
+2024-03-06,Wednesday,lunch,2,Paneer Tikka,main,76,0.85
+2024-03-06,Wednesday,lunch,2,Butter Chicken,main,69,0.85
+2024-03-06,Wednesday,lunch,2,Dal Makhani,main,61,0.85
+2024-03-06,Wednesday,lunch,2,Chole Bhature,main,57,0.85
+2024-03-06,Wednesday,lunch,2,Milkshake,drinks,57,0.85
+2024-03-06,Wednesday,lunch,2,Chicken Curry,main,56,0.85
+2024-03-06,Wednesday,lunch,2,Veg Thali,main,54,0.85
+2024-03-06,Wednesday,lunch,2,Raita,sides,53,0.85
+2024-03-06,Wednesday,lunch,2,Coffee,drinks,44,0.85
+2024-03-06,Wednesday,lunch,2,Egg Curry,main,43,0.85
+2024-03-06,Wednesday,lunch,2,Roti,sides,43,0.85
+2024-03-06,Wednesday,lunch,2,Mineral Water,drinks,43,0.85
+2024-03-06,Wednesday,lunch,2,Plain Rice,sides,43,0.85
+2024-03-06,Wednesday,lunch,2,Fruit Juice,drinks,42,0.85
+2024-03-06,Wednesday,lunch,2,Cold Coffee,drinks,42,0.85
+2024-03-06,Wednesday,lunch,2,Garlic Naan,sides,42,0.85
+2024-03-06,Wednesday,lunch,2,Pizza,main,42,0.85
+2024-03-06,Wednesday,lunch,2,Soup,sides,41,0.85
+2024-03-06,Wednesday,lunch,2,Bread Rolls,sides,40,0.85
+2024-03-06,Wednesday,lunch,2,Papad,sides,40,0.85
+2024-03-06,Wednesday,lunch,2,Jeera Rice,sides,40,0.85
+2024-03-06,Wednesday,lunch,2,Biryani,main,39,0.85
+2024-03-06,Wednesday,lunch,2,French Fries,sides,39,0.85
+2024-03-06,Wednesday,lunch,2,Fresh Lime,drinks,38,0.85
+2024-03-06,Wednesday,lunch,2,Soft Drink,drinks,38,0.85
+2024-03-06,Wednesday,lunch,2,Buttermilk,drinks,37,0.85
+2024-03-06,Wednesday,lunch,2,Lassi,drinks,35,0.85
+2024-03-06,Wednesday,lunch,2,Fish Fry,main,34,0.85
+2024-03-06,Wednesday,lunch,2,Masala Chai,drinks,34,0.85
+2024-03-06,Wednesday,lunch,2,Salad,sides,30,0.85
+2024-03-06,Wednesday,snacks,3,Paneer Tikka,main,74,0.85
+2024-03-06,Wednesday,snacks,3,Butter Chicken,main,68,0.85
+2024-03-06,Wednesday,snacks,3,Dal Makhani,main,60,0.85
+2024-03-06,Wednesday,snacks,3,Milkshake,drinks,57,0.85
+2024-03-06,Wednesday,snacks,3,Chole Bhature,main,56,0.85
+2024-03-06,Wednesday,snacks,3,Chicken Curry,main,54,0.85
+2024-03-06,Wednesday,snacks,3,Veg Thali,main,53,0.85
+2024-03-06,Wednesday,snacks,3,Raita,sides,52,0.85
+2024-03-06,Wednesday,snacks,3,Coffee,drinks,43,0.85
+2024-03-06,Wednesday,snacks,3,Egg Curry,main,42,0.85
+2024-03-06,Wednesday,snacks,3,Roti,sides,42,0.85
+2024-03-06,Wednesday,snacks,3,Mineral Water,drinks,42,0.85
+2024-03-06,Wednesday,snacks,3,Plain Rice,sides,42,0.85
+2024-03-06,Wednesday,snacks,3,Fruit Juice,drinks,41,0.85
+2024-03-06,Wednesday,snacks,3,Cold Coffee,drinks,41,0.85
+2024-03-06,Wednesday,snacks,3,Pizza,main,41,0.85
+2024-03-06,Wednesday,snacks,3,Garlic Naan,sides,40,0.85
+2024-03-06,Wednesday,snacks,3,Soup,sides,40,0.85
+2024-03-06,Wednesday,snacks,3,Bread Rolls,sides,39,0.85
+2024-03-06,Wednesday,snacks,3,Papad,sides,39,0.85
+2024-03-06,Wednesday,snacks,3,Jeera Rice,sides,39,0.85
+2024-03-06,Wednesday,snacks,3,Biryani,main,37,0.85
+2024-03-06,Wednesday,snacks,3,Fresh Lime,drinks,37,0.85
+2024-03-06,Wednesday,snacks,3,Soft Drink,drinks,37,0.85
+2024-03-06,Wednesday,snacks,3,French Fries,sides,37,0.85
+2024-03-06,Wednesday,snacks,3,Buttermilk,drinks,36,0.85
+2024-03-06,Wednesday,snacks,3,Lassi,drinks,35,0.85
+2024-03-06,Wednesday,snacks,3,Masala Chai,drinks,34,0.85
+2024-03-06,Wednesday,snacks,3,Fish Fry,main,32,0.85
+2024-03-06,Wednesday,snacks,3,Salad,sides,29,0.85
+2024-03-06,Wednesday,dinner,4,Paneer Tikka,main,75,0.85
+2024-03-06,Wednesday,dinner,4,Butter Chicken,main,69,0.85
+2024-03-06,Wednesday,dinner,4,Dal Makhani,main,61,0.85
+2024-03-06,Wednesday,dinner,4,Milkshake,drinks,57,0.85
+2024-03-06,Wednesday,dinner,4,Chole Bhature,main,56,0.85
+2024-03-06,Wednesday,dinner,4,Chicken Curry,main,55,0.85
+2024-03-06,Wednesday,dinner,4,Veg Thali,main,53,0.85
+2024-03-06,Wednesday,dinner,4,Raita,sides,52,0.85
+2024-03-06,Wednesday,dinner,4,Egg Curry,main,43,0.85
+2024-03-06,Wednesday,dinner,4,Coffee,drinks,43,0.85
+2024-03-06,Wednesday,dinner,4,Roti,sides,42,0.85
+2024-03-06,Wednesday,dinner,4,Mineral Water,drinks,42,0.85
+2024-03-06,Wednesday,dinner,4,Plain Rice,sides,42,0.85
+2024-03-06,Wednesday,dinner,4,Pizza,main,42,0.85
+2024-03-06,Wednesday,dinner,4,Fruit Juice,drinks,41,0.85
+2024-03-06,Wednesday,dinner,4,Cold Coffee,drinks,41,0.85
+2024-03-06,Wednesday,dinner,4,Garlic Naan,sides,41,0.85
+2024-03-06,Wednesday,dinner,4,Soup,sides,40,0.85
+2024-03-06,Wednesday,dinner,4,Papad,sides,40,0.85
+2024-03-06,Wednesday,dinner,4,Bread Rolls,sides,39,0.85
+2024-03-06,Wednesday,dinner,4,Jeera Rice,sides,39,0.85
+2024-03-06,Wednesday,dinner,4,Biryani,main,38,0.85
+2024-03-06,Wednesday,dinner,4,Soft Drink,drinks,38,0.85
+2024-03-06,Wednesday,dinner,4,French Fries,sides,38,0.85
+2024-03-06,Wednesday,dinner,4,Fresh Lime,drinks,37,0.85
+2024-03-06,Wednesday,dinner,4,Buttermilk,drinks,36,0.85
+2024-03-06,Wednesday,dinner,4,Lassi,drinks,35,0.85
+2024-03-06,Wednesday,dinner,4,Masala Chai,drinks,34,0.85
+2024-03-06,Wednesday,dinner,4,Fish Fry,main,33,0.85
+2024-03-06,Wednesday,dinner,4,Salad,sides,29,0.85

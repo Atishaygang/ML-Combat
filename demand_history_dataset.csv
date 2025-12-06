@@ -1,0 +1,651 @@
+date,day_of_week,time_slot,item_name,item_category,weather,temperature,price,past_1_day_demand,past_7_day_avg_demand,holiday,festival_week,exam_week,special_event_on_campus,stock_available,demand
+2024-01-01,Monday,breakfast,Chicken Curry,main,hot,22,160.95,12,14,0,0,0,0,full,14
+2024-01-01,Monday,lunch,Fruit Juice,drinks,cold,12,48.45,36,43,0,0,1,0,full,41
+2024-01-01,Monday,breakfast,Egg Curry,main,hot,26,119.19,8,8,0,0,1,0,full,8
+2024-01-01,Monday,snacks,Cold Coffee,drinks,hot,16,57.6,24,20,0,0,1,0,limited,22
+2024-01-01,Monday,snacks,Chicken Curry,main,hot,34,187.76,15,17,0,0,0,0,full,18
+2024-01-01,Monday,breakfast,Butter Chicken,main,cold,17,206.22,13,11,0,0,1,0,full,12
+2024-01-01,Monday,snacks,Veg Thali,main,cold,18,122.73,35,43,0,0,0,1,full,42
+2024-01-01,Monday,dinner,Coffee,drinks,cold,17,26.8,16,14,0,0,0,0,limited,14
+2024-01-01,Monday,snacks,Chicken Curry,main,cold,10,165.36,39,32,0,1,1,0,full,34
+2024-01-01,Monday,lunch,Fish Fry,main,hot,32,143.36,198,176,1,1,1,0,full,166
+2024-01-02,Tuesday,lunch,Veg Thali,main,hot,17,139.79,77,89,0,0,1,0,full,89
+2024-01-02,Tuesday,dinner,Chole Bhature,main,hot,24,87.44,40,50,0,0,0,0,full,50
+2024-01-02,Tuesday,lunch,Paneer Tikka,main,hot,22,174.56,63,62,0,0,0,0,full,58
+2024-01-02,Tuesday,dinner,Dal Makhani,main,cold,11,111.63,53,46,0,0,0,0,limited,51
+2024-01-02,Tuesday,snacks,Veg Thali,main,hot,21,122.26,20,16,0,0,0,0,limited,18
+2024-01-02,Tuesday,breakfast,Veg Thali,main,hot,28,149.56,12,10,0,0,0,0,full,11
+2024-01-02,Tuesday,dinner,Fruit Juice,drinks,cold,9,46.27,21,23,0,0,0,0,full,22
+2024-01-02,Tuesday,lunch,Chole Bhature,main,hot,20,97.09,48,54,0,0,1,0,limited,60
+2024-01-02,Tuesday,snacks,Roti,sides,cold,12,19.36,17,17,0,0,0,0,limited,17
+2024-01-02,Tuesday,breakfast,Chole Bhature,main,hot,31,84.73,20,19,0,1,1,0,full,19
+2024-01-03,Wednesday,breakfast,Fruit Juice,drinks,cold,8,45.45,36,31,1,0,0,0,full,34
+2024-01-03,Wednesday,snacks,Mineral Water,drinks,cold,6,23.19,25,23,0,0,0,0,full,23
+2024-01-03,Wednesday,dinner,Masala Chai,drinks,hot,17,20.53,40,47,1,0,0,0,full,49
+2024-01-03,Wednesday,breakfast,Roti,sides,hot,18,19.26,22,27,0,0,1,1,full,26
+2024-01-03,Wednesday,lunch,Garlic Naan,sides,hot,25,33.18,56,53,0,0,0,0,full,59
+2024-01-03,Wednesday,dinner,Veg Thali,main,cold,16,129.85,87,70,0,0,0,0,full,74
+2024-01-03,Wednesday,dinner,Fruit Juice,drinks,cold,5,42.17,63,55,0,1,0,1,full,58
+2024-01-03,Wednesday,breakfast,Bread Rolls,sides,hot,23,48.81,19,21,0,0,0,0,full,22
+2024-01-03,Wednesday,snacks,Buttermilk,drinks,hot,24,21.92,51,56,0,0,0,0,full,54
+2024-01-03,Wednesday,lunch,Milkshake,drinks,cold,17,73.09,29,28,0,0,0,0,full,30
+2024-01-04,Thursday,dinner,Lassi,drinks,hot,24,53.46,34,35,0,0,0,0,full,39
+2024-01-04,Thursday,lunch,Bread Rolls,sides,hot,29,34.88,48,63,0,0,0,0,full,60
+2024-01-04,Thursday,breakfast,Roti,sides,hot,31,14.65,21,20,0,0,1,0,full,21
+2024-01-04,Thursday,dinner,Fruit Juice,drinks,cold,19,52.75,28,28,0,0,0,0,full,28
+2024-01-04,Thursday,snacks,Plain Rice,sides,cold,12,73.88,28,33,0,0,0,0,full,34
+2024-01-04,Thursday,dinner,Garlic Naan,sides,hot,28,41.51,52,43,0,0,1,0,limited,45
+2024-01-04,Thursday,dinner,Soup,sides,hot,30,58.09,42,39,0,0,0,0,full,43
+2024-01-04,Thursday,breakfast,Bread Rolls,sides,hot,17,34.23,30,27,0,0,0,0,full,28
+2024-01-04,Thursday,dinner,Plain Rice,sides,cold,5,79.15,40,47,0,0,1,0,full,50
+2024-01-04,Thursday,breakfast,Lassi,drinks,hot,19,47.38,42,37,0,0,1,0,full,36
+2024-01-05,Friday,lunch,Plain Rice,sides,hot,24,71.84,78,91,0,1,0,0,full,88
+2024-01-05,Friday,snacks,Milkshake,drinks,hot,33,66.82,79,64,0,0,0,0,full,70
+2024-01-05,Friday,snacks,Mineral Water,drinks,hot,28,23.87,41,37,0,0,0,0,limited,37
+2024-01-05,Friday,snacks,Paneer Tikka,main,cold,19,185.53,23,28,0,0,0,0,full,27
+2024-01-05,Friday,snacks,Bread Rolls,sides,cold,5,34.81,47,43,0,0,0,0,full,44
+2024-01-05,Friday,breakfast,Chicken Curry,main,hot,27,172.77,17,19,0,0,0,0,full,19
+2024-01-05,Friday,snacks,Salad,sides,hot,18,43.83,68,76,0,0,0,1,full,75
+2024-01-05,Friday,snacks,Veg Thali,main,cold,12,121.64,43,38,0,0,0,0,full,37
+2024-01-05,Friday,dinner,Butter Chicken,main,cold,20,184.56,84,86,0,0,1,0,limited,85
+2024-01-05,Friday,breakfast,Biryani,main,cold,7,156.77,31,31,1,0,0,0,full,32
+2024-01-06,Saturday,dinner,Bread Rolls,sides,hot,34,31.62,79,72,1,0,0,0,full,78
+2024-01-06,Saturday,dinner,Bread Rolls,sides,cold,14,34.67,63,58,0,0,0,0,full,57
+2024-01-06,Saturday,lunch,Plain Rice,sides,hot,35,71.9,79,67,0,0,0,0,full,68
+2024-01-06,Saturday,dinner,Fresh Lime,drinks,cold,13,33.22,27,36,0,0,0,0,full,33
+2024-01-06,Saturday,breakfast,Fresh Lime,drinks,hot,20,36.35,33,38,0,0,1,0,full,40
+2024-01-06,Saturday,snacks,Plain Rice,sides,hot,25,60.73,42,43,0,0,0,0,full,47
+2024-01-06,Saturday,dinner,Masala Chai,drinks,cold,18,15.52,32,36,0,0,0,0,full,38
+2024-01-06,Saturday,dinner,Butter Chicken,main,hot,20,184.54,91,80,0,0,0,0,full,86
+2024-01-06,Saturday,snacks,Fresh Lime,drinks,cold,20,35.08,43,36,1,0,0,0,limited,38
+2024-01-06,Saturday,dinner,Soup,sides,cold,5,52.97,93,101,0,0,0,1,full,100
+2024-01-07,Sunday,dinner,Papad,sides,hot,22,13.53,43,47,0,0,0,0,full,46
+2024-01-07,Sunday,lunch,Garlic Naan,sides,hot,31,48.21,48,60,1,0,0,0,full,56
+2024-01-07,Sunday,lunch,Dal Makhani,main,cold,15,126.01,92,94,0,0,0,0,full,88
+2024-01-07,Sunday,dinner,Masala Chai,drinks,hot,22,15.98,128,110,0,1,1,0,full,112
+2024-01-07,Sunday,snacks,Butter Chicken,main,cold,6,211.7,20,26,0,0,0,0,full,25
+2024-01-07,Sunday,lunch,Bread Rolls,sides,hot,22,48.02,42,48,0,0,0,0,full,49
+2024-01-07,Sunday,snacks,Fresh Lime,drinks,cold,13,33.81,22,25,0,0,1,0,full,25
+2024-01-07,Sunday,breakfast,Soft Drink,drinks,cold,5,34.97,24,28,0,0,0,0,full,27
+2024-01-07,Sunday,snacks,Veg Thali,main,cold,9,137.39,35,41,0,1,0,0,full,43
+2024-01-07,Sunday,dinner,Veg Thali,main,hot,32,147.42,64,51,0,0,0,0,full,54
+2024-01-08,Monday,snacks,Dal Makhani,main,hot,19,135.37,15,17,0,0,0,0,full,18
+2024-01-08,Monday,snacks,Coffee,drinks,cold,16,21.08,15,20,0,0,0,0,limited,19
+2024-01-08,Monday,snacks,Cold Coffee,drinks,hot,35,68.93,52,48,0,1,0,0,full,53
+2024-01-08,Monday,lunch,French Fries,sides,cold,18,72.31,64,73,0,0,1,0,full,71
+2024-01-08,Monday,lunch,French Fries,sides,hot,26,67.96,60,75,0,0,0,1,full,71
+2024-01-08,Monday,dinner,Veg Thali,main,hot,16,142.95,36,44,0,0,0,0,full,41
+2024-01-08,Monday,snacks,Pizza,main,hot,23,233.05,13,17,0,0,0,0,full,17
+2024-01-08,Monday,lunch,Buttermilk,drinks,hot,20,24.48,46,44,0,0,0,0,full,45
+2024-01-08,Monday,lunch,Masala Chai,drinks,cold,19,16.08,51,57,0,0,1,0,full,53
+2024-01-08,Monday,snacks,Lassi,drinks,hot,19,50.61,29,25,0,0,0,0,limited,28
+2024-01-09,Tuesday,breakfast,Fruit Juice,drinks,hot,28,41.9,50,45,0,0,0,0,full,47
+2024-01-09,Tuesday,lunch,Mineral Water,drinks,hot,17,22.78,47,44,0,0,0,0,full,46
+2024-01-09,Tuesday,breakfast,Papad,sides,cold,6,13.28,23,29,1,0,0,0,full,28
+2024-01-09,Tuesday,snacks,Chicken Curry,main,hot,28,160.79,33,28,0,1,1,0,full,30
+2024-01-09,Tuesday,lunch,Salad,sides,cold,16,52.66,63,54,0,1,0,0,full,58
+2024-01-09,Tuesday,dinner,Papad,sides,hot,26,10.78,40,44,0,0,1,0,limited,49
+2024-01-09,Tuesday,dinner,Soft Drink,drinks,cold,19,36.78,24,23,0,0,0,0,full,24
+2024-01-09,Tuesday,lunch,Bread Rolls,sides,hot,15,32.4,73,70,0,1,0,0,full,76
+2024-01-09,Tuesday,lunch,Fruit Juice,drinks,cold,7,46.26,27,29,0,0,0,0,full,29
+2024-01-09,Tuesday,snacks,Egg Curry,main,hot,25,103.1,27,27,0,1,0,0,full,28
+2024-01-10,Wednesday,breakfast,Salad,sides,cold,12,58.12,22,22,0,0,0,0,full,21
+2024-01-10,Wednesday,lunch,Paneer Tikka,main,hot,23,183.19,60,57,0,0,0,0,full,55
+2024-01-10,Wednesday,dinner,Milkshake,drinks,cold,15,61.12,26,28,0,0,0,0,full,29
+2024-01-10,Wednesday,breakfast,Salad,sides,hot,35,51.09,42,36,0,1,0,0,full,37
+2024-01-10,Wednesday,lunch,Bread Rolls,sides,cold,9,31.69,66,85,1,0,1,0,limited,82
+2024-01-10,Wednesday,dinner,Fruit Juice,drinks,hot,26,55.78,32,35,0,0,0,0,full,39
+2024-01-10,Wednesday,dinner,Salad,sides,hot,25,53.24,59,50,0,0,1,0,full,55
+2024-01-10,Wednesday,dinner,Buttermilk,drinks,hot,31,29.51,39,33,0,0,0,0,full,36
+2024-01-10,Wednesday,lunch,Paneer Tikka,main,cold,8,186.29,68,61,0,0,0,0,full,66
+2024-01-10,Wednesday,lunch,Milkshake,drinks,hot,29,75.05,75,80,0,0,0,1,full,85
+2024-01-11,Thursday,dinner,Fish Fry,main,cold,19,145.99,88,70,0,0,0,0,full,77
+2024-01-11,Thursday,dinner,Soup,sides,hot,31,52.95,40,32,0,0,0,0,limited,34
+2024-01-11,Thursday,dinner,Garlic Naan,sides,cold,6,36.37,46,41,0,0,0,0,full,43
+2024-01-11,Thursday,lunch,Butter Chicken,main,cold,20,183.17,96,85,0,0,0,0,full,85
+2024-01-11,Thursday,dinner,Chicken Curry,main,hot,24,185.1,49,50,0,0,0,0,full,49
+2024-01-11,Thursday,lunch,Lassi,drinks,cold,18,50.47,38,33,0,0,0,0,full,33
+2024-01-11,Thursday,breakfast,French Fries,sides,hot,35,64.82,25,30,0,0,0,0,full,30
+2024-01-11,Thursday,snacks,Butter Chicken,main,cold,15,205.27,23,30,0,0,0,0,full,29
+2024-01-11,Thursday,dinner,Chicken Curry,main,hot,16,184.46,56,71,0,1,0,0,full,69
+2024-01-11,Thursday,snacks,Garlic Naan,sides,cold,13,37.73,21,21,0,0,1,0,limited,22
+2024-01-12,Friday,snacks,Egg Curry,main,hot,28,109.83,24,23,0,0,0,0,full,24
+2024-01-12,Friday,dinner,French Fries,sides,hot,26,73.42,47,49,0,0,0,0,full,47
+2024-01-12,Friday,lunch,Biryani,main,cold,6,150.97,66,66,0,0,0,0,limited,68
+2024-01-12,Friday,dinner,Pizza,main,hot,31,209.3,132,105,0,0,0,1,full,114
+2024-01-12,Friday,snacks,Mineral Water,drinks,hot,34,22.26,65,61,0,1,0,0,limited,67
+2024-01-12,Friday,snacks,Buttermilk,drinks,hot,32,26.38,48,44,0,1,1,0,limited,48
+2024-01-12,Friday,lunch,Veg Thali,main,cold,5,146.53,108,117,0,0,0,1,full,113
+2024-01-12,Friday,dinner,Soft Drink,drinks,cold,7,31.28,34,34,0,0,0,0,full,34
+2024-01-12,Friday,lunch,Soup,sides,hot,18,68.95,46,46,0,0,0,0,full,51
+2024-01-12,Friday,lunch,Fruit Juice,drinks,cold,9,51.61,33,34,0,0,0,0,full,32
+2024-01-13,Saturday,snacks,Masala Chai,drinks,hot,17,19.17,60,62,0,0,0,0,full,61
+2024-01-13,Saturday,snacks,Fresh Lime,drinks,cold,12,34.4,32,37,0,0,0,0,full,37
+2024-01-13,Saturday,snacks,Buttermilk,drinks,cold,17,22.67,32,37,0,0,0,0,full,39
+2024-01-13,Saturday,dinner,Soft Drink,drinks,hot,20,39.96,69,59,0,1,0,0,full,60
+2024-01-13,Saturday,breakfast,Soup,sides,cold,12,63.09,21,22,0,0,0,0,limited,21
+2024-01-13,Saturday,dinner,Chicken Curry,main,cold,17,162.21,107,92,0,0,0,0,full,97
+2024-01-13,Saturday,breakfast,Paneer Tikka,main,cold,16,175.27,15,17,0,0,1,0,full,19
+2024-01-13,Saturday,snacks,Soup,sides,cold,9,69.81,34,36,0,0,0,0,full,38
+2024-01-13,Saturday,dinner,Milkshake,drinks,cold,20,75.94,55,47,0,0,0,1,full,52
+2024-01-13,Saturday,dinner,Bread Rolls,sides,hot,16,32.96,52,69,0,0,0,0,full,64
+2024-01-14,Sunday,breakfast,Butter Chicken,main,cold,15,198.86,24,22,0,0,0,0,full,22
+2024-01-14,Sunday,lunch,Buttermilk,drinks,cold,17,27.72,53,52,0,0,1,0,full,51
+2024-01-14,Sunday,dinner,Veg Thali,main,cold,14,141.15,84,97,0,1,0,0,full,90
+2024-01-14,Sunday,snacks,Plain Rice,sides,cold,17,74.28,36,35,0,1,1,0,full,37
+2024-01-14,Sunday,dinner,Veg Thali,main,cold,13,135.93,59,71,0,0,0,0,full,73
+2024-01-14,Sunday,dinner,Biryani,main,hot,32,169.52,69,72,1,0,0,0,full,76
+2024-01-14,Sunday,breakfast,Pizza,main,hot,32,241.88,17,23,0,1,0,0,full,22
+2024-01-14,Sunday,dinner,Chicken Curry,main,hot,15,179.24,97,77,0,0,1,0,full,84
+2024-01-14,Sunday,dinner,Roti,sides,hot,25,17.91,46,39,0,0,0,0,full,42
+2024-01-14,Sunday,dinner,Soup,sides,cold,7,50.14,54,53,0,0,1,0,limited,56
+2024-01-15,Monday,snacks,Bread Rolls,sides,hot,23,38.11,35,32,0,0,0,0,full,31
+2024-01-15,Monday,snacks,Coffee,drinks,cold,16,26.06,25,24,0,0,0,0,full,25
+2024-01-15,Monday,lunch,Pizza,main,hot,31,227.38,55,50,0,0,0,0,full,54
+2024-01-15,Monday,snacks,Mineral Water,drinks,hot,21,20.66,37,37,0,0,1,0,full,37
+2024-01-15,Monday,snacks,Masala Chai,drinks,cold,13,15.64,37,29,0,0,0,0,full,32
+2024-01-15,Monday,dinner,Chicken Curry,main,cold,10,189.79,81,76,0,0,1,0,full,71
+2024-01-15,Monday,dinner,Chole Bhature,main,hot,35,109.36,70,70,0,0,1,0,full,64
+2024-01-15,Monday,dinner,Fruit Juice,drinks,cold,17,54.5,15,13,0,0,0,0,limited,14
+2024-01-15,Monday,breakfast,Veg Thali,main,hot,18,121.33,15,15,0,0,0,0,full,15
+2024-01-15,Monday,breakfast,Chole Bhature,main,cold,12,89.62,14,17,0,0,0,0,full,17
+2024-01-16,Tuesday,lunch,Salad,sides,cold,6,51.12,40,44,0,0,0,0,full,43
+2024-01-16,Tuesday,dinner,Buttermilk,drinks,cold,18,23.01,31,30,0,0,0,0,full,28
+2024-01-16,Tuesday,dinner,Soup,sides,hot,27,51.85,42,45,0,0,0,0,full,48
+2024-01-16,Tuesday,breakfast,Veg Thali,main,hot,30,125.7,25,24,0,1,0,0,full,23
+2024-01-16,Tuesday,lunch,Milkshake,drinks,hot,27,67.19,67,66,1,0,0,0,full,67
+2024-01-16,Tuesday,breakfast,Mineral Water,drinks,cold,11,21.3,27,26,0,0,0,0,full,27
+2024-01-16,Tuesday,lunch,Fish Fry,main,hot,27,162.9,56,54,0,0,0,0,full,52
+2024-01-16,Tuesday,dinner,Fish Fry,main,hot,19,141.76,89,86,0,0,1,0,full,79
+2024-01-16,Tuesday,breakfast,Egg Curry,main,hot,35,108.54,14,13,0,0,0,0,full,14
+2024-01-16,Tuesday,dinner,Butter Chicken,main,cold,5,207.91,67,53,0,0,0,0,full,57
+2024-01-17,Wednesday,breakfast,Lassi,drinks,hot,21,59.19,30,35,0,0,0,0,full,34
+2024-01-17,Wednesday,snacks,Coffee,drinks,hot,17,20.83,57,52,0,0,0,0,full,54
+2024-01-17,Wednesday,breakfast,Masala Chai,drinks,hot,21,21.84,33,34,1,0,0,0,limited,33
+2024-01-17,Wednesday,lunch,Garlic Naan,sides,hot,33,41.28,85,77,0,0,1,0,full,75
+2024-01-17,Wednesday,snacks,Jeera Rice,sides,hot,31,82.1,34,36,0,0,0,0,full,33
+2024-01-17,Wednesday,snacks,Chicken Curry,main,cold,20,171.4,27,28,0,0,0,0,full,30
+2024-01-17,Wednesday,breakfast,Chicken Curry,main,hot,27,160.16,16,16,0,0,0,0,full,17
+2024-01-17,Wednesday,lunch,Biryani,main,cold,19,167.91,87,68,0,0,0,0,full,76
+2024-01-17,Wednesday,dinner,Plain Rice,sides,hot,33,62.92,40,42,0,0,0,0,full,44
+2024-01-17,Wednesday,breakfast,Salad,sides,hot,35,47.91,26,30,0,0,0,0,full,28
+2024-01-18,Thursday,dinner,Raita,sides,hot,24,39.69,36,33,0,1,0,0,limited,34
+2024-01-18,Thursday,lunch,Raita,sides,cold,17,37.68,106,106,0,1,0,1,full,98
+2024-01-18,Thursday,lunch,Salad,sides,hot,28,48.46,51,54,0,0,0,0,full,53
+2024-01-18,Thursday,dinner,Fruit Juice,drinks,cold,6,41.7,46,42,0,0,1,0,full,44
+2024-01-18,Thursday,breakfast,Soft Drink,drinks,cold,18,36.88,22,23,0,0,0,0,full,24
+2024-01-18,Thursday,lunch,Garlic Naan,sides,cold,8,36.97,84,76,0,1,0,0,full,76
+2024-01-18,Thursday,snacks,Plain Rice,sides,cold,19,72.96,24,30,0,0,1,0,full,28
+2024-01-18,Thursday,lunch,Lassi,drinks,hot,25,52.81,59,74,0,1,0,0,full,73
+2024-01-18,Thursday,lunch,Bread Rolls,sides,cold,17,41.55,55,53,0,0,0,0,full,55
+2024-01-18,Thursday,lunch,Plain Rice,sides,cold,20,66.96,62,63,0,0,0,0,full,60
+2024-01-19,Friday,snacks,Milkshake,drinks,hot,19,67.77,58,56,0,0,0,0,full,57
+2024-01-19,Friday,dinner,Fruit Juice,drinks,hot,32,57.31,51,48,0,0,0,0,full,52
+2024-01-19,Friday,dinner,Fruit Juice,drinks,cold,18,40.62,53,55,0,0,1,0,full,58
+2024-01-19,Friday,snacks,Dal Makhani,main,cold,8,132.7,49,48,0,0,0,1,full,51
+2024-01-19,Friday,dinner,Veg Thali,main,cold,6,143.27,78,71,0,0,1,0,limited,70
+2024-01-19,Friday,snacks,Milkshake,drinks,cold,10,70.65,22,28,0,0,1,0,full,26
+2024-01-19,Friday,snacks,Bread Rolls,sides,cold,8,43.12,34,37,0,0,0,0,full,40
+2024-01-19,Friday,snacks,Egg Curry,main,cold,9,116.4,26,24,0,0,0,0,full,26
+2024-01-19,Friday,snacks,French Fries,sides,cold,5,73.95,71,62,0,0,0,1,full,64
+2024-01-19,Friday,dinner,Dal Makhani,main,cold,15,120.31,69,78,0,0,0,0,full,85
+2024-01-20,Saturday,dinner,Paneer Tikka,main,hot,29,186.46,103,96,0,1,0,1,limited,90
+2024-01-20,Saturday,breakfast,Buttermilk,drinks,cold,7,26.99,39,38,0,1,0,0,full,37
+2024-01-20,Saturday,breakfast,Dal Makhani,main,hot,19,113.62,25,23,0,0,0,0,full,24
+2024-01-20,Saturday,lunch,Plain Rice,sides,hot,18,62.66,98,115,0,1,0,0,full,115
+2024-01-20,Saturday,breakfast,Lassi,drinks,cold,16,57.2,22,28,0,0,0,0,full,27
+2024-01-20,Saturday,dinner,Raita,sides,cold,9,32.85,51,68,0,0,0,0,full,64
+2024-01-20,Saturday,snacks,Chole Bhature,main,hot,27,83.38,44,43,0,0,1,1,full,43
+2024-01-20,Saturday,breakfast,Papad,sides,hot,27,14.77,23,26,0,0,0,0,full,29
+2024-01-20,Saturday,snacks,Butter Chicken,main,hot,27,183.3,35,32,0,0,0,0,full,34
+2024-01-20,Saturday,snacks,Chole Bhature,main,hot,19,81.98,38,37,0,0,0,0,full,35
+2024-01-21,Sunday,breakfast,Paneer Tikka,main,cold,8,163.58,25,22,0,0,0,0,full,24
+2024-01-21,Sunday,snacks,Fruit Juice,drinks,cold,10,58.0,19,20,0,0,1,0,full,20
+2024-01-21,Sunday,snacks,Milkshake,drinks,hot,30,65.1,56,57,0,0,0,0,full,55
+2024-01-21,Sunday,lunch,Fruit Juice,drinks,hot,16,43.58,36,47,0,0,0,0,limited,45
+2024-01-21,Sunday,dinner,Fish Fry,main,hot,28,160.2,87,98,1,0,1,0,full,98
+2024-01-21,Sunday,breakfast,Plain Rice,sides,cold,14,65.83,33,29,0,0,0,0,full,31
+2024-01-21,Sunday,snacks,Mineral Water,drinks,hot,32,21.73,72,68,0,0,0,0,full,63
+2024-01-21,Sunday,breakfast,Soft Drink,drinks,cold,8,31.42,35,41,0,1,0,1,limited,44
+2024-01-21,Sunday,dinner,Buttermilk,drinks,cold,7,20.62,26,29,0,0,0,0,full,31
+2024-01-21,Sunday,snacks,Papad,sides,cold,19,10.78,38,38,0,0,0,0,full,39
+2024-01-22,Monday,snacks,Dal Makhani,main,cold,19,130.91,23,20,0,0,0,0,full,21
+2024-01-22,Monday,breakfast,Cold Coffee,drinks,cold,17,58.09,41,36,0,0,0,1,full,38
+2024-01-22,Monday,dinner,Biryani,main,hot,15,170.59,40,48,0,0,0,0,full,48
+2024-01-22,Monday,breakfast,Paneer Tikka,main,hot,35,161.28,10,12,0,0,1,0,full,12
+2024-01-22,Monday,dinner,Garlic Naan,sides,cold,18,30.69,27,29,0,0,0,0,limited,31
+2024-01-22,Monday,dinner,Mineral Water,drinks,hot,17,23.15,40,39,0,0,0,0,full,36
+2024-01-22,Monday,snacks,Soup,sides,cold,16,54.38,52,42,1,0,0,0,full,47
+2024-01-22,Monday,dinner,Buttermilk,drinks,hot,20,20.56,28,34,0,0,0,0,limited,32
+2024-01-22,Monday,dinner,Jeera Rice,sides,hot,22,84.01,38,38,0,0,0,0,full,38
+2024-01-22,Monday,lunch,Soup,sides,cold,10,50.01,51,53,0,0,0,0,full,58
+2024-01-23,Tuesday,lunch,Garlic Naan,sides,hot,19,49.21,44,37,0,1,0,0,limited,38
+2024-01-23,Tuesday,breakfast,Salad,sides,cold,9,46.35,34,36,1,0,0,0,full,34
+2024-01-23,Tuesday,snacks,Pizza,main,hot,27,247.43,14,13,0,0,0,0,limited,12
+2024-01-23,Tuesday,breakfast,Pizza,main,cold,12,217.34,18,19,0,0,0,0,full,18
+2024-01-23,Tuesday,snacks,Garlic Naan,sides,cold,11,37.72,41,37,0,0,0,0,full,35
+2024-01-23,Tuesday,dinner,Papad,sides,cold,8,12.26,34,38,0,0,0,0,full,43
+2024-01-23,Tuesday,snacks,Paneer Tikka,main,cold,10,170.14,24,21,0,0,0,0,limited,21
+2024-01-23,Tuesday,dinner,Lassi,drinks,cold,10,58.51,30,27,0,0,1,0,full,29
+2024-01-23,Tuesday,breakfast,Egg Curry,main,cold,9,104.41,14,16,0,0,0,0,full,16
+2024-01-23,Tuesday,breakfast,Plain Rice,sides,cold,17,67.42,29,30,0,1,0,0,full,34
+2024-01-24,Wednesday,dinner,Salad,sides,hot,23,56.16,40,34,0,0,0,0,full,37
+2024-01-24,Wednesday,breakfast,Soup,sides,cold,20,50.69,21,21,0,0,0,0,limited,21
+2024-01-24,Wednesday,lunch,Dal Makhani,main,hot,20,123.06,65,66,1,0,0,0,limited,62
+2024-01-24,Wednesday,snacks,Plain Rice,sides,hot,27,60.25,23,24,0,0,1,0,limited,23
+2024-01-24,Wednesday,breakfast,Jeera Rice,sides,hot,33,72.02,22,21,0,0,1,0,full,22
+2024-01-24,Wednesday,dinner,Raita,sides,cold,20,30.39,49,50,0,0,0,0,full,53
+2024-01-24,Wednesday,dinner,Papad,sides,hot,25,10.49,44,56,0,0,0,0,full,52
+2024-01-24,Wednesday,dinner,Salad,sides,cold,7,57.34,59,54,0,0,1,0,full,59
+2024-01-24,Wednesday,snacks,Fruit Juice,drinks,cold,9,44.01,15,17,0,0,0,0,limited,19
+2024-01-24,Wednesday,snacks,Cold Coffee,drinks,cold,16,57.45,27,33,0,0,0,0,full,31
+2024-01-25,Thursday,snacks,Jeera Rice,sides,cold,7,87.14,23,20,0,0,0,0,limited,22
+2024-01-25,Thursday,dinner,Masala Chai,drinks,hot,30,23.05,61,53,1,0,0,0,full,52
+2024-01-25,Thursday,dinner,Papad,sides,cold,13,10.04,67,60,0,0,0,0,full,57
+2024-01-25,Thursday,snacks,Plain Rice,sides,cold,7,79.04,26,30,0,0,0,0,full,30
+2024-01-25,Thursday,lunch,Pizza,main,cold,15,220.93,102,131,0,0,0,1,full,126
+2024-01-25,Thursday,lunch,Roti,sides,cold,16,10.98,75,89,0,0,1,0,full,84
+2024-01-25,Thursday,lunch,Buttermilk,drinks,hot,22,22.61,63,55,0,0,0,0,full,56
+2024-01-25,Thursday,breakfast,Roti,sides,hot,27,13.43,19,18,0,0,1,0,limited,17
+2024-01-25,Thursday,lunch,Jeera Rice,sides,hot,30,74.19,89,81,0,1,0,0,full,87
+2024-01-25,Thursday,breakfast,Pizza,main,cold,18,218.66,23,26,0,1,0,0,full,25
+2024-01-26,Friday,lunch,Butter Chicken,main,hot,22,186.68,79,83,0,0,0,0,full,87
+2024-01-26,Friday,snacks,Jeera Rice,sides,cold,20,74.57,31,38,0,0,1,0,full,37
+2024-01-26,Friday,lunch,Fish Fry,main,hot,27,159.86,39,50,0,0,0,0,limited,49
+2024-01-26,Friday,dinner,Raita,sides,hot,32,34.21,48,49,0,0,0,0,full,48
+2024-01-26,Friday,lunch,Plain Rice,sides,hot,24,70.46,61,54,0,0,0,0,full,57
+2024-01-26,Friday,breakfast,Mineral Water,drinks,hot,30,23.35,39,47,0,0,0,0,full,47
+2024-01-26,Friday,breakfast,Roti,sides,cold,14,13.6,17,16,0,0,1,0,limited,18
+2024-01-26,Friday,breakfast,Biryani,main,hot,25,174.45,14,16,0,0,0,0,full,15
+2024-01-26,Friday,snacks,French Fries,sides,cold,10,68.32,47,43,0,0,0,0,full,42
+2024-01-26,Friday,lunch,Soft Drink,drinks,cold,5,34.88,50,47,0,1,0,0,full,52
+2024-01-27,Saturday,snacks,Chole Bhature,main,hot,25,94.46,32,28,0,0,0,0,full,31
+2024-01-27,Saturday,breakfast,Biryani,main,cold,20,151.51,19,17,0,0,0,0,limited,18
+2024-01-27,Saturday,lunch,Dal Makhani,main,cold,19,110.53,144,179,0,0,0,1,full,178
+2024-01-27,Saturday,breakfast,Milkshake,drinks,cold,11,76.89,29,27,0,0,0,0,full,27
+2024-01-27,Saturday,snacks,Mineral Water,drinks,hot,18,21.46,47,40,0,0,0,0,limited,44
+2024-01-27,Saturday,lunch,Jeera Rice,sides,cold,8,86.49,51,57,0,0,0,0,full,55
+2024-01-27,Saturday,breakfast,Milkshake,drinks,hot,29,74.72,82,86,0,0,0,1,full,85
+2024-01-27,Saturday,lunch,Milkshake,drinks,hot,19,68.37,51,45,0,0,0,0,limited,48
+2024-01-27,Saturday,dinner,Salad,sides,cold,9,50.96,85,78,0,0,1,0,full,78
+2024-01-27,Saturday,lunch,Veg Thali,main,cold,16,136.27,221,214,1,0,0,1,full,204
+2024-01-28,Sunday,dinner,Milkshake,drinks,cold,14,61.06,26,30,0,0,0,0,full,29
+2024-01-28,Sunday,snacks,Fresh Lime,drinks,hot,16,31.02,64,63,0,0,0,0,full,59
+2024-01-28,Sunday,dinner,Chole Bhature,main,cold,6,96.56,179,203,1,0,1,1,full,199
+2024-01-28,Sunday,dinner,Fish Fry,main,hot,21,155.42,55,57,0,0,0,0,full,57
+2024-01-28,Sunday,lunch,Pizza,main,cold,5,202.54,107,106,0,0,0,0,full,103
+2024-01-28,Sunday,dinner,Fruit Juice,drinks,cold,7,50.1,25,22,0,0,0,0,full,25
+2024-01-28,Sunday,lunch,Fish Fry,main,cold,16,162.56,91,104,0,1,0,0,full,108
+2024-01-28,Sunday,lunch,Milkshake,drinks,hot,16,70.8,88,80,0,0,1,0,full,76
+2024-01-28,Sunday,snacks,Fruit Juice,drinks,cold,20,43.35,40,36,0,1,0,0,limited,40
+2024-01-28,Sunday,breakfast,Veg Thali,main,cold,8,144.5,13,11,0,0,1,0,full,13
+2024-01-29,Monday,snacks,Paneer Tikka,main,hot,16,172.23,13,13,0,0,0,0,limited,14
+2024-01-29,Monday,dinner,Coffee,drinks,hot,35,23.58,40,45,0,0,0,0,full,44
+2024-01-29,Monday,breakfast,French Fries,sides,cold,17,75.94,19,21,0,0,0,0,full,21
+2024-01-29,Monday,snacks,Buttermilk,drinks,hot,32,25.48,36,42,0,0,0,0,full,41
+2024-01-29,Monday,snacks,Egg Curry,main,hot,20,107.02,19,19,0,0,0,0,full,18
+2024-01-29,Monday,dinner,Fruit Juice,drinks,hot,24,47.14,25,27,0,0,0,0,limited,29
+2024-01-29,Monday,breakfast,Fish Fry,main,cold,19,164.23,13,15,0,0,0,0,full,16
+2024-01-29,Monday,lunch,Soft Drink,drinks,cold,16,33.05,40,48,0,0,1,0,full,47
+2024-01-29,Monday,snacks,Chole Bhature,main,hot,23,98.95,20,21,0,0,0,0,full,20
+2024-01-29,Monday,lunch,Chole Bhature,main,cold,20,105.71,54,49,0,0,0,0,full,54
+2024-01-30,Tuesday,snacks,Masala Chai,drinks,hot,34,20.66,44,54,0,0,0,0,full,52
+2024-01-30,Tuesday,snacks,Veg Thali,main,cold,12,130.84,18,17,0,0,0,0,limited,19
+2024-01-30,Tuesday,snacks,Chole Bhature,main,cold,13,106.95,18,21,0,0,0,0,full,20
+2024-01-30,Tuesday,lunch,Soft Drink,drinks,cold,16,31.66,32,29,0,0,0,0,full,31
+2024-01-30,Tuesday,lunch,Fish Fry,main,hot,22,157.72,54,54,0,0,0,0,full,57
+2024-01-30,Tuesday,lunch,Milkshake,drinks,hot,19,63.6,60,58,0,0,0,0,full,58
+2024-01-30,Tuesday,breakfast,Fresh Lime,drinks,hot,21,36.01,49,41,0,1,1,0,full,44
+2024-01-30,Tuesday,snacks,Fish Fry,main,cold,7,155.13,15,16,0,0,0,0,limited,18
+2024-01-30,Tuesday,dinner,Milkshake,drinks,hot,32,76.55,45,42,0,0,0,0,full,41
+2024-01-30,Tuesday,dinner,Garlic Naan,sides,cold,12,48.16,48,46,1,0,0,0,full,47
+2024-01-31,Wednesday,snacks,Roti,sides,hot,24,10.07,40,39,0,0,0,0,full,40
+2024-01-31,Wednesday,lunch,Buttermilk,drinks,cold,16,25.65,38,31,0,0,0,0,full,32
+2024-01-31,Wednesday,lunch,Soup,sides,cold,10,64.11,55,50,0,0,0,0,full,49
+2024-01-31,Wednesday,lunch,Jeera Rice,sides,hot,21,71.04,90,91,0,0,1,0,full,86
+2024-01-31,Wednesday,lunch,Bread Rolls,sides,cold,7,49.69,43,44,0,0,0,0,full,43
+2024-01-31,Wednesday,breakfast,Dal Makhani,main,cold,5,127.99,12,13,0,0,1,0,full,14
+2024-01-31,Wednesday,breakfast,Roti,sides,hot,20,12.0,27,27,0,0,0,0,full,25
+2024-01-31,Wednesday,snacks,Fruit Juice,drinks,cold,16,51.5,23,22,1,0,0,0,limited,24
+2024-01-31,Wednesday,breakfast,Fresh Lime,drinks,cold,8,36.94,27,28,0,1,1,0,full,27
+2024-01-31,Wednesday,snacks,French Fries,sides,hot,30,64.6,67,57,0,0,0,1,full,57
+2024-02-01,Thursday,breakfast,Fresh Lime,drinks,hot,24,34.77,27,22,0,0,1,0,limited,24
+2024-02-01,Thursday,lunch,Roti,sides,hot,22,11.56,64,56,0,0,0,0,full,55
+2024-02-01,Thursday,dinner,Masala Chai,drinks,hot,30,17.75,78,71,0,0,1,0,full,71
+2024-02-01,Thursday,dinner,Pizza,main,hot,16,243.02,75,71,0,0,1,0,full,77
+2024-02-01,Thursday,dinner,Garlic Naan,sides,hot,21,35.26,54,44,0,0,0,0,full,46
+2024-02-01,Thursday,lunch,Raita,sides,hot,28,31.31,82,84,0,0,1,0,full,92
+2024-02-01,Thursday,snacks,Chole Bhature,main,cold,17,92.65,32,28,0,0,0,0,full,28
+2024-02-01,Thursday,snacks,Salad,sides,cold,6,52.6,30,32,0,0,0,0,full,33
+2024-02-01,Thursday,snacks,Garlic Naan,sides,cold,8,40.77,34,36,0,0,0,0,full,38
+2024-02-01,Thursday,dinner,Mineral Water,drinks,hot,27,24.64,59,55,0,0,1,0,full,57
+2024-02-02,Friday,breakfast,Biryani,main,cold,12,176.63,23,20,0,0,0,0,full,20
+2024-02-02,Friday,dinner,Jeera Rice,sides,hot,15,74.21,46,59,0,0,0,0,full,55
+2024-02-02,Friday,dinner,Masala Chai,drinks,hot,27,24.32,53,62,0,1,0,0,full,60
+2024-02-02,Friday,dinner,Lassi,drinks,hot,31,49.52,60,57,0,0,0,0,full,60
+2024-02-02,Friday,dinner,Chole Bhature,main,hot,33,99.19,54,58,0,0,0,0,full,58
+2024-02-02,Friday,breakfast,Salad,sides,cold,18,46.88,25,34,0,0,0,0,full,32
+2024-02-02,Friday,dinner,Garlic Naan,sides,cold,14,38.74,36,34,0,0,0,0,limited,34
+2024-02-02,Friday,dinner,Chicken Curry,main,hot,28,168.16,71,67,0,0,0,0,full,71
+2024-02-02,Friday,lunch,Biryani,main,hot,24,159.62,85,65,0,0,0,0,full,72
+2024-02-02,Friday,breakfast,Salad,sides,hot,29,46.23,40,33,0,0,0,0,full,34
+2024-02-03,Saturday,breakfast,Plain Rice,sides,hot,16,65.0,19,26,0,0,0,0,limited,24
+2024-02-03,Saturday,lunch,French Fries,sides,hot,16,67.78,88,69,0,0,0,0,full,75
+2024-02-03,Saturday,breakfast,Fruit Juice,drinks,hot,23,59.47,41,38,0,0,0,0,full,43
+2024-02-03,Saturday,snacks,Coffee,drinks,cold,12,23.71,30,32,0,0,0,0,full,35
+2024-02-03,Saturday,snacks,Masala Chai,drinks,hot,26,24.82,60,58,0,0,0,0,full,55
+2024-02-03,Saturday,dinner,Cold Coffee,drinks,hot,27,55.89,82,88,0,0,1,0,full,94
+2024-02-03,Saturday,snacks,French Fries,sides,cold,10,60.01,50,49,0,0,0,0,full,53
+2024-02-03,Saturday,breakfast,Buttermilk,drinks,hot,25,24.98,58,54,0,0,0,0,full,56
+2024-02-03,Saturday,snacks,Paneer Tikka,main,hot,16,162.96,30,27,0,0,1,0,full,27
+2024-02-03,Saturday,snacks,Fish Fry,main,hot,34,164.96,14,13,0,0,1,0,limited,14
+2024-02-04,Sunday,dinner,Garlic Naan,sides,cold,6,32.02,47,46,0,0,0,0,full,50
+2024-02-04,Sunday,lunch,Lassi,drinks,cold,8,42.08,39,39,0,0,0,0,full,39
+2024-02-04,Sunday,lunch,Milkshake,drinks,cold,16,72.66,65,67,1,0,1,0,full,71
+2024-02-04,Sunday,lunch,Soup,sides,cold,16,61.92,58,47,1,0,0,0,limited,49
+2024-02-04,Sunday,snacks,Veg Thali,main,cold,5,137.12,28,33,0,1,1,0,full,34
+2024-02-04,Sunday,lunch,Chicken Curry,main,cold,12,182.03,61,51,0,0,0,0,limited,55
+2024-02-04,Sunday,breakfast,Fresh Lime,drinks,hot,33,34.34,26,32,0,0,1,0,limited,31
+2024-02-04,Sunday,breakfast,Soft Drink,drinks,hot,24,31.53,64,59,0,0,0,0,full,54
+2024-02-04,Sunday,breakfast,Egg Curry,main,cold,17,97.88,20,21,0,0,0,0,full,21
+2024-02-04,Sunday,lunch,Soup,sides,hot,30,54.85,90,96,0,0,0,1,full,93
+2024-02-05,Monday,breakfast,Egg Curry,main,cold,16,119.63,16,13,0,0,0,0,full,14
+2024-02-05,Monday,lunch,Garlic Naan,sides,hot,21,34.86,43,54,0,0,0,0,full,51
+2024-02-05,Monday,snacks,Fish Fry,main,hot,24,155.7,18,19,0,0,0,0,full,19
+2024-02-05,Monday,lunch,Masala Chai,drinks,cold,6,19.65,23,29,0,0,0,0,full,29
+2024-02-05,Monday,snacks,Butter Chicken,main,cold,17,214.67,14,17,0,0,1,0,full,17
+2024-02-05,Monday,dinner,Masala Chai,drinks,hot,22,21.84,40,48,1,0,0,0,full,44
+2024-02-05,Monday,snacks,Chicken Curry,main,cold,5,164.12,54,55,1,1,0,0,full,54
+2024-02-05,Monday,lunch,Roti,sides,hot,28,11.39,105,100,1,1,0,0,full,94
+2024-02-05,Monday,snacks,Fruit Juice,drinks,hot,28,46.35,71,56,1,1,0,0,limited,61
+2024-02-05,Monday,snacks,Butter Chicken,main,cold,18,209.53,23,25,1,0,0,0,full,27
+2024-02-06,Tuesday,breakfast,Milkshake,drinks,cold,12,62.68,27,28,0,0,0,0,full,28
+2024-02-06,Tuesday,lunch,French Fries,sides,cold,9,79.0,45,40,0,0,0,1,limited,43
+2024-02-06,Tuesday,lunch,Biryani,main,cold,20,168.24,165,148,0,1,1,0,full,152
+2024-02-06,Tuesday,breakfast,Coffee,drinks,cold,19,27.35,18,18,0,0,1,0,full,18
+2024-02-06,Tuesday,breakfast,Chicken Curry,main,cold,17,187.57,17,14,0,0,0,0,full,15
+2024-02-06,Tuesday,dinner,Chole Bhature,main,hot,20,93.53,69,69,0,1,0,0,full,67
+2024-02-06,Tuesday,lunch,Plain Rice,sides,cold,15,62.28,71,76,0,1,0,0,full,76
+2024-02-06,Tuesday,dinner,Fruit Juice,drinks,hot,27,57.25,19,24,0,0,0,0,limited,23
+2024-02-06,Tuesday,breakfast,Salad,sides,cold,19,55.31,24,24,0,0,1,1,full,25
+2024-02-06,Tuesday,breakfast,Mineral Water,drinks,hot,21,21.22,45,43,0,0,0,0,full,43
+2024-02-07,Wednesday,lunch,Biryani,main,hot,16,158.95,86,104,0,0,1,0,full,106
+2024-02-07,Wednesday,lunch,Chicken Curry,main,hot,29,186.93,60,58,0,0,0,0,full,55
+2024-02-07,Wednesday,breakfast,French Fries,sides,hot,18,72.24,24,22,0,0,0,0,full,22
+2024-02-07,Wednesday,breakfast,Bread Rolls,sides,cold,18,32.59,46,47,0,0,0,1,full,46
+2024-02-07,Wednesday,dinner,Pizza,main,hot,24,242.4,76,62,1,0,0,0,full,64
+2024-02-07,Wednesday,snacks,Soup,sides,hot,15,61.0,29,33,0,0,0,0,full,35
+2024-02-07,Wednesday,dinner,Milkshake,drinks,hot,20,60.71,56,65,0,0,1,0,full,66
+2024-02-07,Wednesday,snacks,Raita,sides,hot,31,36.85,38,32,0,0,0,0,full,33
+2024-02-07,Wednesday,lunch,Garlic Naan,sides,cold,17,47.29,49,44,0,0,0,0,full,46
+2024-02-07,Wednesday,breakfast,Raita,sides,hot,30,31.75,17,20,0,0,1,0,full,22
+2024-02-08,Thursday,breakfast,Soup,sides,hot,30,56.21,27,22,1,0,0,0,limited,25
+2024-02-08,Thursday,lunch,Butter Chicken,main,cold,17,203.77,68,62,0,0,0,0,full,69
+2024-02-08,Thursday,snacks,Pizza,main,cold,11,205.88,28,27,0,0,0,0,full,31
+2024-02-08,Thursday,breakfast,Chole Bhature,main,cold,15,89.34,25,22,0,1,1,0,full,25
+2024-02-08,Thursday,breakfast,Garlic Naan,sides,hot,27,46.72,25,23,0,0,0,0,full,24
+2024-02-08,Thursday,lunch,Fruit Juice,drinks,hot,29,46.21,106,95,0,0,1,0,full,96
+2024-02-08,Thursday,lunch,Pizza,main,cold,16,222.66,49,48,0,0,0,0,limited,50
+2024-02-08,Thursday,dinner,Chicken Curry,main,cold,9,162.13,73,76,0,0,0,0,full,75
+2024-02-08,Thursday,lunch,Cold Coffee,drinks,hot,30,58.71,96,89,0,0,1,0,full,95
+2024-02-08,Thursday,breakfast,Milkshake,drinks,cold,8,79.12,16,20,0,0,0,0,full,19
+2024-02-09,Friday,dinner,French Fries,sides,hot,17,75.14,46,45,0,0,0,0,full,47
+2024-02-09,Friday,dinner,Veg Thali,main,cold,14,149.48,73,79,0,1,0,0,full,88
+2024-02-09,Friday,dinner,Chicken Curry,main,hot,26,163.29,72,87,1,1,0,0,limited,89
+2024-02-09,Friday,dinner,Buttermilk,drinks,cold,17,23.85,39,32,0,0,0,0,full,35
+2024-02-09,Friday,lunch,Butter Chicken,main,hot,35,183.39,57,59,0,0,0,0,limited,60
+2024-02-09,Friday,dinner,Lassi,drinks,cold,18,51.56,29,33,0,0,0,0,full,33
+2024-02-09,Friday,dinner,Milkshake,drinks,cold,6,73.81,33,33,1,0,0,0,full,31
+2024-02-09,Friday,snacks,Soup,sides,hot,31,51.56,36,31,0,0,0,0,limited,33
+2024-02-09,Friday,breakfast,Soup,sides,hot,30,69.56,29,35,0,1,0,0,full,34
+2024-02-09,Friday,snacks,Milkshake,drinks,cold,6,74.75,25,24,0,0,0,0,full,26
+2024-02-10,Saturday,breakfast,Salad,sides,hot,34,51.84,40,43,0,1,0,0,full,41
+2024-02-10,Saturday,snacks,Cold Coffee,drinks,cold,10,68.68,38,42,0,1,0,0,full,39
+2024-02-10,Saturday,dinner,Dal Makhani,main,hot,21,111.58,79,79,0,0,0,0,full,80
+2024-02-10,Saturday,lunch,Raita,sides,cold,13,36.78,101,86,0,1,0,0,full,95
+2024-02-10,Saturday,snacks,Bread Rolls,sides,cold,15,43.51,41,41,0,0,0,0,full,39
+2024-02-10,Saturday,snacks,Lassi,drinks,cold,5,48.92,29,30,0,0,0,0,full,32
+2024-02-10,Saturday,breakfast,Coffee,drinks,hot,34,21.2,49,59,0,0,1,0,full,58
+2024-02-10,Saturday,lunch,Biryani,main,cold,14,162.81,166,144,0,1,0,0,full,150
+2024-02-10,Saturday,lunch,Chicken Curry,main,hot,27,162.08,123,136,0,1,0,0,full,140
+2024-02-10,Saturday,dinner,Biryani,main,cold,11,152.11,113,92,0,0,0,0,full,102
+2024-02-11,Sunday,dinner,Butter Chicken,main,hot,27,217.6,72,79,0,0,1,0,full,74
+2024-02-11,Sunday,breakfast,Cold Coffee,drinks,hot,27,57.18,45,48,1,0,0,0,limited,47
+2024-02-11,Sunday,breakfast,Soup,sides,cold,7,69.35,22,23,0,0,0,0,full,24
+2024-02-11,Sunday,breakfast,Buttermilk,drinks,cold,7,29.96,19,21,0,0,0,0,full,20
+2024-02-11,Sunday,snacks,Soup,sides,cold,5,66.14,33,35,0,0,0,0,full,34
+2024-02-11,Sunday,lunch,Milkshake,drinks,hot,17,60.92,38,42,0,0,0,0,limited,45
+2024-02-11,Sunday,breakfast,Plain Rice,sides,cold,10,72.31,16,18,0,0,1,0,full,19
+2024-02-11,Sunday,dinner,Plain Rice,sides,hot,25,62.41,47,50,0,0,0,0,full,49
+2024-02-11,Sunday,lunch,Roti,sides,hot,19,14.87,43,45,0,0,0,0,full,50
+2024-02-11,Sunday,snacks,French Fries,sides,hot,21,73.83,38,35,0,0,0,0,full,35
+2024-02-12,Monday,breakfast,Fresh Lime,drinks,cold,18,33.62,26,24,0,0,0,0,full,26
+2024-02-12,Monday,lunch,Garlic Naan,sides,hot,18,43.4,61,55,0,0,1,0,full,58
+2024-02-12,Monday,dinner,Papad,sides,cold,6,12.57,30,33,0,0,0,0,full,34
+2024-02-12,Monday,snacks,Roti,sides,cold,12,13.76,20,20,0,0,0,0,limited,21
+2024-02-12,Monday,dinner,Veg Thali,main,cold,10,126.07,45,38,0,0,0,0,limited,42
+2024-02-12,Monday,lunch,Dal Makhani,main,cold,18,129.14,85,107,0,0,1,0,full,98
+2024-02-12,Monday,lunch,Egg Curry,main,cold,11,97.4,72,75,0,0,0,0,full,70
+2024-02-12,Monday,lunch,Masala Chai,drinks,cold,6,19.79,31,27,0,0,0,0,full,28
+2024-02-12,Monday,lunch,Chole Bhature,main,hot,28,94.39,74,73,1,0,0,0,full,69
+2024-02-12,Monday,breakfast,French Fries,sides,hot,27,72.55,31,29,0,1,0,0,full,29
+2024-02-13,Tuesday,snacks,Salad,sides,hot,17,47.28,16,16,0,0,1,0,limited,17
+2024-02-13,Tuesday,breakfast,Papad,sides,hot,35,11.19,16,18,0,0,0,0,limited,17
+2024-02-13,Tuesday,lunch,Cold Coffee,drinks,cold,16,59.05,35,30,0,0,0,0,full,31
+2024-02-13,Tuesday,snacks,Bread Rolls,sides,cold,7,49.17,29,31,0,1,0,0,full,34
+2024-02-13,Tuesday,lunch,Jeera Rice,sides,hot,31,79.48,47,38,1,0,0,0,limited,43
+2024-02-13,Tuesday,lunch,Butter Chicken,main,hot,31,203.73,65,57,0,0,0,0,full,58
+2024-02-13,Tuesday,snacks,Lassi,drinks,cold,10,42.97,33,28,0,0,0,0,full,28
+2024-02-13,Tuesday,lunch,Fruit Juice,drinks,cold,10,44.76,34,34,1,0,0,0,full,37
+2024-02-13,Tuesday,snacks,Jeera Rice,sides,hot,32,89.51,17,19,0,0,1,0,full,21
+2024-02-13,Tuesday,dinner,Dal Makhani,main,cold,9,124.22,105,98,0,0,1,0,full,90
+2024-02-14,Wednesday,lunch,Mineral Water,drinks,cold,8,22.01,45,42,0,1,0,0,full,46
+2024-02-14,Wednesday,breakfast,Cold Coffee,drinks,hot,23,69.52,18,19,0,0,1,0,limited,19
+2024-02-14,Wednesday,breakfast,Buttermilk,drinks,cold,9,23.08,25,23,0,0,0,0,full,25
+2024-02-14,Wednesday,dinner,Soft Drink,drinks,cold,14,38.36,29,32,0,0,1,0,full,34
+2024-02-14,Wednesday,snacks,Pizza,main,cold,7,228.4,25,30,0,0,0,0,full,29
+2024-02-14,Wednesday,snacks,Mineral Water,drinks,hot,24,20.01,62,56,0,0,0,0,full,53
+2024-02-14,Wednesday,dinner,Chicken Curry,main,cold,10,189.83,53,49,0,0,0,0,full,49
+2024-02-14,Wednesday,dinner,French Fries,sides,hot,26,66.39,61,67,0,0,1,0,full,72
+2024-02-14,Wednesday,snacks,Raita,sides,cold,6,31.83,29,27,0,0,1,0,full,27
+2024-02-14,Wednesday,snacks,Fresh Lime,drinks,cold,16,33.73,22,25,0,0,1,0,full,24
+2024-02-15,Thursday,breakfast,Biryani,main,hot,21,171.38,26,23,0,0,0,1,full,24
+2024-02-15,Thursday,breakfast,Biryani,main,hot,30,165.69,10,11,0,0,0,0,limited,12
+2024-02-15,Thursday,breakfast,Biryani,main,hot,22,153.35,12,12,0,0,1,0,full,13
+2024-02-15,Thursday,lunch,Butter Chicken,main,hot,30,211.29,54,66,0,0,0,0,full,62
+2024-02-15,Thursday,lunch,Buttermilk,drinks,hot,17,28.55,49,47,0,0,0,0,full,47
+2024-02-15,Thursday,breakfast,Pizza,main,hot,31,248.68,10,12,0,0,0,0,full,12
+2024-02-15,Thursday,dinner,Bread Rolls,sides,hot,29,40.29,114,100,0,0,1,1,full,104
+2024-02-15,Thursday,dinner,Chole Bhature,main,hot,30,83.47,63,58,0,0,0,0,full,61
+2024-02-15,Thursday,dinner,Chole Bhature,main,cold,14,108.17,88,113,1,0,1,0,full,110
+2024-02-15,Thursday,breakfast,French Fries,sides,hot,18,79.56,16,13,0,0,0,0,limited,14
+2024-02-16,Friday,dinner,Veg Thali,main,cold,20,139.31,72,74,0,0,0,0,full,73
+2024-02-16,Friday,dinner,Soup,sides,cold,9,52.69,42,47,0,0,0,0,full,52
+2024-02-16,Friday,breakfast,Egg Curry,main,cold,9,104.77,20,21,0,0,0,0,full,22
+2024-02-16,Friday,snacks,Buttermilk,drinks,hot,16,24.43,53,63,1,1,0,0,limited,62
+2024-02-16,Friday,snacks,Lassi,drinks,cold,18,53.2,36,34,0,0,0,0,full,35
+2024-02-16,Friday,lunch,Masala Chai,drinks,cold,13,18.2,28,37,0,1,0,0,limited,35
+2024-02-16,Friday,snacks,Milkshake,drinks,hot,35,73.22,59,57,0,0,0,0,full,56
+2024-02-16,Friday,breakfast,Plain Rice,sides,cold,10,78.03,26,25,0,0,0,0,full,25
+2024-02-16,Friday,snacks,Bread Rolls,sides,cold,15,40.06,39,42,0,0,0,0,full,42
+2024-02-16,Friday,snacks,Roti,sides,cold,7,14.02,29,24,0,0,0,0,limited,27
+2024-02-17,Saturday,breakfast,Buttermilk,drinks,cold,7,28.24,24,27,0,0,0,0,full,27
+2024-02-17,Saturday,snacks,Egg Curry,main,cold,13,111.1,37,33,0,0,0,0,full,36
+2024-02-17,Saturday,dinner,Soup,sides,cold,6,56.01,53,61,0,0,0,0,full,58
+2024-02-17,Saturday,breakfast,Cold Coffee,drinks,cold,13,52.27,31,37,0,0,0,0,full,35
+2024-02-17,Saturday,dinner,Soup,sides,cold,18,66.07,43,53,0,0,0,0,full,50
+2024-02-17,Saturday,dinner,Butter Chicken,main,hot,25,206.3,148,131,0,1,1,0,full,126
+2024-02-17,Saturday,lunch,Paneer Tikka,main,hot,31,162.71,102,88,0,0,0,0,full,92
+2024-02-17,Saturday,dinner,Cold Coffee,drinks,cold,11,61.79,43,50,0,0,1,0,full,46
+2024-02-17,Saturday,snacks,Soft Drink,drinks,cold,12,38.21,49,42,1,1,1,0,full,42
+2024-02-17,Saturday,breakfast,Cold Coffee,drinks,cold,17,67.34,42,47,0,1,0,0,full,44
+2024-02-18,Sunday,dinner,Salad,sides,hot,22,56.24,65,56,0,1,0,0,full,59
+2024-02-18,Sunday,breakfast,French Fries,sides,cold,15,70.13,31,31,0,1,1,0,full,30
+2024-02-18,Sunday,snacks,Garlic Naan,sides,hot,35,42.57,28,31,0,0,0,0,full,34
+2024-02-18,Sunday,lunch,Soft Drink,drinks,cold,19,38.0,29,29,0,0,0,0,full,31
+2024-02-18,Sunday,dinner,Cold Coffee,drinks,hot,15,53.97,38,43,1,0,0,0,limited,44
+2024-02-18,Sunday,dinner,Fresh Lime,drinks,hot,17,37.73,62,54,1,0,0,0,full,55
+2024-02-18,Sunday,lunch,Cold Coffee,drinks,hot,23,69.9,48,44,0,0,0,0,full,45
+2024-02-18,Sunday,dinner,Butter Chicken,main,cold,13,183.43,94,89,0,0,0,0,full,82
+2024-02-18,Sunday,dinner,Cold Coffee,drinks,cold,18,54.7,40,36,0,0,0,0,full,34
+2024-02-18,Sunday,breakfast,Chicken Curry,main,cold,14,165.38,26,26,1,0,0,0,full,27
+2024-02-19,Monday,dinner,Paneer Tikka,main,cold,18,185.04,44,36,0,0,0,0,limited,38
+2024-02-19,Monday,snacks,Fresh Lime,drinks,cold,18,38.53,21,17,0,0,1,0,full,19
+2024-02-19,Monday,lunch,Veg Thali,main,hot,16,134.85,45,38,0,0,0,0,limited,38
+2024-02-19,Monday,dinner,Plain Rice,sides,hot,18,76.45,36,32,0,0,0,0,full,34
+2024-02-19,Monday,breakfast,Milkshake,drinks,hot,28,65.69,50,58,1,0,0,0,full,60
+2024-02-19,Monday,breakfast,Jeera Rice,sides,hot,17,83.16,16,20,0,0,0,0,full,20
+2024-02-19,Monday,dinner,Bread Rolls,sides,hot,21,40.94,31,36,0,0,0,0,full,38
+2024-02-19,Monday,lunch,Plain Rice,sides,hot,21,62.41,49,54,0,0,0,0,full,51
+2024-02-19,Monday,snacks,Milkshake,drinks,hot,26,69.53,30,32,0,0,0,0,limited,31
+2024-02-19,Monday,snacks,Lassi,drinks,cold,18,54.27,21,21,0,0,1,0,full,21
+2024-02-20,Tuesday,breakfast,French Fries,sides,cold,7,76.83,17,17,1,0,0,0,limited,19
+2024-02-20,Tuesday,breakfast,Chole Bhature,main,hot,31,87.65,14,12,0,0,0,0,full,14
+2024-02-20,Tuesday,dinner,Biryani,main,cold,6,170.11,75,90,0,1,0,0,full,83
+2024-02-20,Tuesday,lunch,Biryani,main,hot,34,150.4,68,68,0,0,0,0,full,70
+2024-02-20,Tuesday,dinner,Bread Rolls,sides,cold,17,43.92,28,34,0,0,0,0,full,35
+2024-02-20,Tuesday,lunch,Cold Coffee,drinks,cold,11,68.05,25,25,0,0,0,0,full,26
+2024-02-20,Tuesday,breakfast,Bread Rolls,sides,hot,21,46.95,19,19,0,0,0,0,full,20
+2024-02-20,Tuesday,snacks,Dal Makhani,main,cold,20,116.96,11,14,0,0,1,0,limited,14
+2024-02-20,Tuesday,breakfast,Raita,sides,cold,8,32.88,31,32,0,1,0,0,full,34
+2024-02-20,Tuesday,lunch,Buttermilk,drinks,cold,9,26.53,17,19,0,0,0,0,limited,18
+2024-02-21,Wednesday,lunch,Cold Coffee,drinks,cold,7,58.32,30,31,0,0,0,0,full,33
+2024-02-21,Wednesday,breakfast,Fish Fry,main,cold,16,150.13,12,14,0,0,1,0,full,14
+2024-02-21,Wednesday,dinner,Papad,sides,cold,6,13.02,31,42,0,0,1,0,limited,39
+2024-02-21,Wednesday,dinner,Paneer Tikka,main,hot,32,164.71,39,40,0,0,0,0,limited,40
+2024-02-21,Wednesday,breakfast,Fish Fry,main,cold,9,165.04,11,12,0,0,1,0,full,13
+2024-02-21,Wednesday,snacks,Raita,sides,cold,12,34.13,33,36,0,0,0,0,full,34
+2024-02-21,Wednesday,snacks,Dal Makhani,main,hot,15,133.17,19,18,0,0,0,0,full,20
+2024-02-21,Wednesday,lunch,Masala Chai,drinks,cold,18,24.09,22,25,0,0,0,0,full,25
+2024-02-21,Wednesday,lunch,Soft Drink,drinks,cold,11,38.12,31,30,0,0,0,0,full,28
+2024-02-21,Wednesday,breakfast,Chole Bhature,main,cold,17,82.78,34,35,0,0,0,1,full,34
+2024-02-22,Thursday,lunch,Butter Chicken,main,cold,12,213.66,65,60,0,0,0,0,full,65
+2024-02-22,Thursday,breakfast,Salad,sides,hot,29,58.75,26,21,0,0,0,0,full,23
+2024-02-22,Thursday,snacks,Bread Rolls,sides,hot,27,37.23,36,36,0,0,0,0,full,34
+2024-02-22,Thursday,breakfast,Butter Chicken,main,cold,9,200.76,17,18,0,0,0,0,full,19
+2024-02-22,Thursday,dinner,French Fries,sides,cold,10,77.27,30,34,0,0,0,0,full,35
+2024-02-22,Thursday,lunch,Buttermilk,drinks,hot,34,21.18,62,63,0,0,0,0,full,66
+2024-02-22,Thursday,breakfast,Biryani,main,cold,6,150.06,24,27,1,0,0,0,full,30
+2024-02-22,Thursday,dinner,Fresh Lime,drinks,cold,15,35.05,25,25,0,0,0,0,full,26
+2024-02-22,Thursday,snacks,Pizza,main,cold,17,236.8,35,32,0,0,0,1,limited,31
+2024-02-22,Thursday,snacks,Coffee,drinks,hot,21,27.51,74,94,1,0,0,1,full,92
+2024-02-23,Friday,lunch,Chicken Curry,main,hot,22,169.61,78,85,0,0,0,0,full,79
+2024-02-23,Friday,snacks,Jeera Rice,sides,cold,5,73.36,37,38,0,0,0,0,full,42
+2024-02-23,Friday,snacks,Jeera Rice,sides,hot,34,72.85,57,69,1,0,0,0,full,64
+2024-02-23,Friday,breakfast,Veg Thali,main,hot,34,121.82,20,20,0,0,0,0,full,21
+2024-02-23,Friday,dinner,Cold Coffee,drinks,hot,23,52.51,55,60,0,0,0,0,full,57
+2024-02-23,Friday,lunch,Fish Fry,main,hot,22,153.94,108,129,0,0,1,0,full,118
+2024-02-23,Friday,breakfast,Dal Makhani,main,cold,13,125.31,21,20,0,0,0,0,full,20
+2024-02-23,Friday,snacks,Egg Curry,main,hot,19,114.06,34,29,0,1,1,0,full,29
+2024-02-23,Friday,dinner,Roti,sides,cold,15,19.22,49,55,0,1,0,0,full,62
+2024-02-23,Friday,lunch,Soup,sides,cold,17,66.64,58,53,0,0,0,0,full,55
+2024-02-24,Saturday,dinner,Buttermilk,drinks,cold,10,21.93,51,49,0,0,1,0,full,47
+2024-02-24,Saturday,snacks,Paneer Tikka,main,cold,12,181.21,19,23,0,0,0,0,limited,22
+2024-02-24,Saturday,dinner,Chicken Curry,main,cold,10,161.96,74,85,0,0,0,0,full,90
+2024-02-24,Saturday,lunch,Fresh Lime,drinks,hot,15,34.54,95,97,1,0,0,0,full,90
+2024-02-24,Saturday,breakfast,Raita,sides,cold,13,37.21,31,27,0,0,0,0,full,27
+2024-02-24,Saturday,snacks,Egg Curry,main,hot,25,102.71,17,17,0,0,0,0,limited,19
+2024-02-24,Saturday,snacks,Paneer Tikka,main,hot,30,167.41,37,34,0,0,0,0,full,32
+2024-02-24,Saturday,snacks,Cold Coffee,drinks,hot,34,51.21,65,75,0,0,0,0,full,71
+2024-02-24,Saturday,breakfast,Butter Chicken,main,cold,6,191.8,20,26,0,0,0,0,full,25
+2024-02-24,Saturday,lunch,Milkshake,drinks,hot,29,78.75,94,92,0,0,1,0,full,96
+2024-02-25,Sunday,lunch,Paneer Tikka,main,hot,34,175.27,96,99,0,0,1,0,full,97
+2024-02-25,Sunday,lunch,Biryani,main,hot,16,167.51,55,64,0,0,0,0,full,65
+2024-02-25,Sunday,snacks,Papad,sides,hot,31,14.29,28,30,0,0,0,0,full,32
+2024-02-25,Sunday,lunch,Fish Fry,main,hot,30,168.89,77,74,0,1,0,0,full,80
+2024-02-25,Sunday,dinner,Dal Makhani,main,hot,15,133.05,62,54,0,0,0,0,full,56
+2024-02-25,Sunday,dinner,Butter Chicken,main,cold,5,203.43,59,66,0,0,0,0,full,73
+2024-02-25,Sunday,lunch,Jeera Rice,sides,hot,23,86.86,42,54,0,0,0,0,full,53
+2024-02-25,Sunday,dinner,Coffee,drinks,cold,11,29.77,29,27,0,0,1,0,limited,26
+2024-02-25,Sunday,breakfast,Biryani,main,hot,21,157.34,11,10,0,0,0,0,limited,11
+2024-02-25,Sunday,snacks,Fish Fry,main,hot,16,154.67,28,27,0,0,0,0,full,26
+2024-02-26,Monday,breakfast,Chole Bhature,main,cold,16,101.47,13,14,0,0,0,0,full,15
+2024-02-26,Monday,breakfast,Veg Thali,main,hot,29,148.06,11,10,0,0,0,0,full,11
+2024-02-26,Monday,breakfast,French Fries,sides,cold,12,68.18,23,24,0,0,0,0,full,25
+2024-02-26,Monday,lunch,Roti,sides,cold,7,17.86,56,61,0,0,1,0,full,67
+2024-02-26,Monday,breakfast,Cold Coffee,drinks,cold,11,53.81,21,26,0,0,0,0,full,25
+2024-02-26,Monday,snacks,Chicken Curry,main,cold,16,174.16,27,23,0,0,0,0,full,25
+2024-02-26,Monday,dinner,Veg Thali,main,hot,30,130.22,52,45,0,0,0,0,full,46
+2024-02-26,Monday,dinner,Dal Makhani,main,cold,5,134.31,51,54,0,0,0,0,full,55
+2024-02-26,Monday,dinner,Fruit Juice,drinks,cold,15,59.89,14,14,0,0,0,0,limited,13
+2024-02-26,Monday,dinner,Roti,sides,cold,7,18.95,25,30,0,0,0,0,full,30
+2024-02-27,Tuesday,breakfast,Milkshake,drinks,cold,5,73.19,12,15,0,0,1,0,full,15
+2024-02-27,Tuesday,lunch,Raita,sides,cold,10,39.04,57,48,1,0,0,0,full,50
+2024-02-27,Tuesday,dinner,Pizza,main,cold,11,203.2,78,70,0,0,0,0,full,70
+2024-02-27,Tuesday,dinner,French Fries,sides,hot,17,65.95,68,57,0,1,0,0,full,61
+2024-02-27,Tuesday,lunch,Pizza,main,cold,19,202.18,75,94,0,0,0,0,full,88
+2024-02-27,Tuesday,snacks,Coffee,drinks,hot,30,25.04,48,46,0,0,0,0,full,50
+2024-02-27,Tuesday,lunch,Masala Chai,drinks,cold,5,23.56,18,21,0,0,0,0,full,23
+2024-02-27,Tuesday,lunch,French Fries,sides,cold,19,76.41,63,65,0,0,0,1,full,73
+2024-02-27,Tuesday,breakfast,Chicken Curry,main,hot,32,173.22,14,14,0,0,0,0,full,13
+2024-02-27,Tuesday,lunch,Garlic Naan,sides,hot,27,34.03,58,46,0,0,0,0,full,50
+2024-02-28,Wednesday,breakfast,Garlic Naan,sides,hot,25,46.71,40,33,0,0,0,1,full,37
+2024-02-28,Wednesday,breakfast,Papad,sides,hot,34,11.78,19,19,0,0,1,0,full,20
+2024-02-28,Wednesday,dinner,Dal Makhani,main,hot,17,122.33,39,43,0,0,0,0,limited,40
+2024-02-28,Wednesday,lunch,Plain Rice,sides,cold,17,77.68,67,58,0,1,0,0,full,59
+2024-02-28,Wednesday,snacks,Pizza,main,cold,17,201.06,28,32,0,0,0,0,full,34
+2024-02-28,Wednesday,dinner,Pizza,main,hot,16,211.9,72,60,0,0,0,0,full,61
+2024-02-28,Wednesday,snacks,Chicken Curry,main,cold,6,185.41,29,33,0,1,0,0,full,33
+2024-02-28,Wednesday,lunch,Cold Coffee,drinks,cold,15,51.04,32,25,0,0,0,0,limited,28
+2024-02-28,Wednesday,lunch,Fruit Juice,drinks,hot,22,48.48,49,54,0,0,0,0,full,54
+2024-02-28,Wednesday,lunch,French Fries,sides,hot,26,75.21,54,44,0,0,0,0,full,49
+2024-02-29,Thursday,dinner,Plain Rice,sides,cold,9,71.24,40,44,0,0,0,0,full,43
+2024-02-29,Thursday,lunch,Veg Thali,main,hot,15,131.84,65,66,0,0,0,0,full,69
+2024-02-29,Thursday,breakfast,Garlic Naan,sides,hot,27,45.03,53,50,1,0,0,1,full,49
+2024-02-29,Thursday,snacks,Masala Chai,drinks,cold,18,21.76,31,28,0,0,0,0,full,30
+2024-02-29,Thursday,dinner,Lassi,drinks,cold,12,52.89,53,56,0,1,1,0,full,56
+2024-02-29,Thursday,breakfast,Cold Coffee,drinks,cold,10,57.66,39,44,0,0,0,1,full,41
+2024-02-29,Thursday,breakfast,Pizza,main,cold,9,208.42,17,22,0,0,0,0,full,21
+2024-02-29,Thursday,dinner,Soft Drink,drinks,cold,18,39.48,25,21,0,0,0,0,full,23
+2024-02-29,Thursday,breakfast,Lassi,drinks,hot,23,52.73,58,64,1,1,0,0,full,70
+2024-02-29,Thursday,breakfast,Garlic Naan,sides,hot,30,43.31,14,16,0,0,0,0,limited,18
+2024-03-01,Friday,breakfast,Bread Rolls,sides,cold,20,49.99,21,18,0,0,0,0,limited,18
+2024-03-01,Friday,dinner,Masala Chai,drinks,cold,15,24.25,29,35,0,0,1,0,full,35
+2024-03-01,Friday,lunch,French Fries,sides,cold,18,72.68,73,64,0,0,0,0,full,62
+2024-03-01,Friday,dinner,Pizza,main,cold,17,223.81,61,52,0,0,0,0,limited,57
+2024-03-01,Friday,dinner,Bread Rolls,sides,hot,19,39.96,73,71,0,1,0,0,full,65
+2024-03-01,Friday,dinner,Dal Makhani,main,hot,30,112.68,78,67,0,0,0,0,full,72
+2024-03-01,Friday,snacks,Salad,sides,hot,23,52.67,42,36,0,1,0,0,limited,38
+2024-03-01,Friday,lunch,Milkshake,drinks,hot,35,75.7,93,90,0,1,0,0,full,96
+2024-03-01,Friday,snacks,Chicken Curry,main,hot,18,171.03,28,24,0,0,1,0,full,24
+2024-03-01,Friday,breakfast,Garlic Naan,sides,hot,27,40.4,35,39,1,0,0,0,full,40
+2024-03-02,Saturday,dinner,Jeera Rice,sides,cold,12,86.03,53,49,0,0,0,0,full,51
+2024-03-02,Saturday,breakfast,Bread Rolls,sides,cold,11,46.56,48,46,0,0,0,1,full,44
+2024-03-02,Saturday,breakfast,Dal Makhani,main,cold,14,120.12,52,46,1,0,1,1,full,44
+2024-03-02,Saturday,dinner,Chole Bhature,main,cold,14,102.57,132,126,0,0,1,0,full,118
+2024-03-02,Saturday,snacks,Jeera Rice,sides,hot,29,84.71,39,36,0,0,0,0,full,36
+2024-03-02,Saturday,lunch,Raita,sides,hot,16,36.5,73,63,0,1,0,0,limited,62
+2024-03-02,Saturday,dinner,Butter Chicken,main,hot,22,211.03,73,63,0,0,0,0,full,69
+2024-03-02,Saturday,dinner,Soft Drink,drinks,cold,19,35.1,31,31,0,0,0,0,full,31
+2024-03-02,Saturday,snacks,Coffee,drinks,hot,27,20.63,88,74,0,0,0,0,full,79
+2024-03-02,Saturday,breakfast,Soup,sides,cold,7,65.06,38,30,0,0,0,0,full,33
+2024-03-03,Sunday,lunch,Chole Bhature,main,cold,15,105.54,77,65,0,0,0,0,full,65
+2024-03-03,Sunday,snacks,Lassi,drinks,cold,5,50.68,19,19,0,0,1,0,full,20
+2024-03-03,Sunday,snacks,Fruit Juice,drinks,hot,18,44.3,35,35,0,0,0,0,limited,35
+2024-03-03,Sunday,snacks,Pizza,main,cold,7,247.24,30,24,0,0,0,0,full,26
+2024-03-03,Sunday,lunch,Chicken Curry,main,hot,26,169.49,71,81,0,0,0,0,full,75
+2024-03-03,Sunday,lunch,Chicken Curry,main,hot,32,170.01,78,64,0,0,0,0,full,68
+2024-03-03,Sunday,breakfast,Egg Curry,main,hot,27,107.66,12,14,1,0,0,0,limited,15
+2024-03-03,Sunday,snacks,Fresh Lime,drinks,hot,16,39.68,59,60,0,1,0,0,full,57
+2024-03-03,Sunday,dinner,Lassi,drinks,cold,5,45.35,30,28,0,0,0,0,full,29
+2024-03-03,Sunday,lunch,Milkshake,drinks,cold,19,68.56,65,60,0,1,0,0,full,57
+2024-03-04,Monday,snacks,Coffee,drinks,cold,18,20.94,25,29,0,0,0,0,full,31
+2024-03-04,Monday,dinner,Egg Curry,main,hot,30,90.42,58,46,0,0,0,0,full,52
+2024-03-04,Monday,dinner,Fruit Juice,drinks,cold,12,53.68,40,38,1,0,1,1,limited,41
+2024-03-04,Monday,lunch,Paneer Tikka,main,cold,9,163.4,103,115,0,1,0,0,full,115
+2024-03-04,Monday,breakfast,Salad,sides,cold,14,58.58,14,15,0,0,0,0,limited,14
+2024-03-04,Monday,dinner,Mineral Water,drinks,hot,26,23.61,28,34,0,0,0,0,full,35
+2024-03-04,Monday,lunch,Chole Bhature,main,hot,28,91.86,52,50,0,0,0,0,full,54
+2024-03-04,Monday,snacks,Dal Makhani,main,cold,10,113.32,23,26,0,0,0,0,full,27
+2024-03-04,Monday,snacks,Biryani,main,hot,30,170.45,35,33,1,1,0,0,full,32
+2024-03-04,Monday,dinner,Soft Drink,drinks,hot,18,36.84,44,38,1,0,0,0,full,39
+2024-03-05,Tuesday,breakfast,French Fries,sides,cold,14,64.99,30,29,0,0,0,0,full,27
+2024-03-05,Tuesday,lunch,Soft Drink,drinks,hot,30,39.93,46,41,0,0,0,0,full,44
+2024-03-05,Tuesday,lunch,Garlic Naan,sides,cold,11,38.15,65,58,1,0,0,0,full,62
+2024-03-05,Tuesday,snacks,French Fries,sides,hot,31,74.23,22,17,0,0,0,0,limited,19
+2024-03-05,Tuesday,breakfast,Fish Fry,main,hot,24,150.91,11,12,0,1,0,0,limited,14
+2024-03-05,Tuesday,lunch,Papad,sides,cold,16,13.15,38,51,0,0,0,0,full,47
+2024-03-05,Tuesday,lunch,Dal Makhani,main,hot,17,126.01,58,67,1,0,0,0,full,69
+2024-03-05,Tuesday,snacks,Buttermilk,drinks,cold,19,29.52,21,23,0,0,0,0,full,25
+2024-03-05,Tuesday,lunch,Garlic Naan,sides,hot,21,33.31,37,41,0,0,0,0,limited,39
+2024-03-05,Tuesday,dinner,Fresh Lime,drinks,hot,20,35.13,29,25,0,0,0,0,limited,27
